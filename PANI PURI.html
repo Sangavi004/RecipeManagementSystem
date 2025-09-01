@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>W3.CSS Template</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<style>
+body {
+  font-family: "Times New Roman", Georgia, Serif;}
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display";
+  letter-spacing: 5px;
+}
+.about-container {
+  border-color: rgb(18, 25, 25);
+  border-style:solid ;
+  border-radius: 0%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.about-text {
+  flex: 1;
+  padding: 20px;
+}
+.about-image {
+  flex: 1;
+  padding: 0px;
+}
+.about-image img {
+  max-width: 90%;
+  height: 40%;
+}
+.circle {
+            width: 50px;
+            height: 50px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+          }
+          .previous {
+            left: 20px;
+          }
+          .next {
+            right: 20px;
+          }
+          .arrow {
+            width: 20px;
+            height: 20px;
+            border-top: 2px solid rgb(19, 17, 17);
+            border-right: 2px solid rgb(19,17,17);
+          }
+          /* Adjust rotation for the previous arrow */
+          .previous .arrow {
+            transform: rotate(-135deg);
+          }
+          /* Adjust rotation for the next arrow */
+          .next .arrow {
+            transform: rotate(45deg);
+          }
+</style>
+</head>
+<body>
+   <!-- Previous button -->
+<a href="recipes.html" class="circle previous">
+  <div class="arrow"></div>
+</a>
+<!-- Next button -->
+<a href="vadai.html" class="circle next">
+  <div class="arrow"></div>
+</a>
+<!-- Page content -->
+<div class="w3-content" style="max-width:1100px">
+  <!-- About Section -->
+  <div class="w3-row w3-padding-34" id="about">
+    <div class="about-container">
+      <div class="about-text">
+        <h1 class="w3-center">PANI PURI</h1><br>
+        <h4 class="w3-center">INGREDIENTS</h4>
+      <UL>
+      <li><P class="w3-large">2 to 3 potatoes medium-sized</P></li>
+      <li><P class="w3-large">1 onion small to medium-sized, optional</P></li>
+      <li><P class="w3-large">1 to 1.5 tablespoons chopped coriander leaves (cilantro)</P></li>
+      <li><P class="w3-large">1 teaspoon roasted cumin powder</P></li>
+      <li><P class="w3-large">1 teaspoon chaat masala powder</P></li>
+      <li><P class="w3-large">¼ teaspoon red chili powder</P></li>
+      <li><P class="w3-large">black salt or regular salt or pink salt</P></li>
+      </div>
+      <div class="about-image">
+        <img src="pani puri (1).jpg" class="w3-round w3-image w3-opacity-min" alt="Table Setting">
+      </div>
+    </div>
+  </div>
+  <hr>
+  <hr>
+</body>
+</html>
